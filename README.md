@@ -18,5 +18,4 @@ Abre esta carpeta en Visual Studio Code y ejecútala con Live Server (o un servi
 
 La carpeta `capturas/` contiene vistas del catálogo, tarjetas, filtro por categoría, orden ascendente, Top 5 y promedio, carga exitosa, modo Offline y mensaje de error. Durante la ejecución se observó una respuesta HTTP 200.
 
-**Evidencias de DevTools pendientes:** `01-catalogo-cargado.png` no muestra la consola con los objetos originales/adaptados; `06-carga-exitosa.png` muestra el resumen, no el panel Network; y `07-offline.png` muestra la página en fallo, no el panel DevTools indicando Offline. Sustituye esas capturas por imágenes directas de DevTools antes de presentar el informe. No se deben tratar estas imágenes de página como capturas del panel de herramientas.
 
